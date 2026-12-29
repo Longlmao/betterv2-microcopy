@@ -1,0 +1,36 @@
+{
+  "publish": {
+    "title": "Publish “{report}” in {space}?",
+    "body": "All members, including guests, can read the report immediately. Only staff can see attachments.",
+    "cancel": "Cancel",
+    "submit": "Publish report"
+  },
+  "reminder": {
+    "title": "Preview reminder email?",
+    "body": "The reminder is for {count, plural, one {# person who hasn’t responded} other {# people who haven’t responded}}. You can send it from the preview.",
+    "cancel": "Cancel",
+    "submit": "Preview email"
+  },
+  "device": {
+    "title": "Remove “{album}” from this phone?",
+    "body": "The album stays on the server and on your other devices.",
+    "cancel": "Cancel",
+    "submit": "Remove download"
+  },
+  "upload": {
+    "title": "Upload paused",
+    "body": "This phone is offline. Your progress is saved. The upload of “{file}” will resume automatically when you’re back online.",
+    "submit": "Open network settings"
+  },
+  "offline": {
+    "title": "Changes saved on this device",
+    "body": "“{note}” will sync when you’re back online. Teammates won’t see your edits until then.",
+    "dismiss": "Dismiss"
+  },
+  "link": {
+    "title": "Anyone with the link can view “{board}”",
+    "body": "",
+    "submit": "Copy view-only link",
+    "closeLabel": "Close sharing options"
+  }
+}

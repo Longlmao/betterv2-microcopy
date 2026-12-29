@@ -1,0 +1,5 @@
+Edit this dialog only if needed. Return only the dialog in screen order. The field has the accessible name “Folder name” and its existing value is selected. Cancel discards edits and Rename applies the new name. Preserve the field as shown.
+
+Rename folder
+[Brand assets]
+Cancel | Rename

@@ -1,0 +1,194 @@
+{
+  "01": {
+    "A": "astra-skill",
+    "B": "neon-base",
+    "C": "sonnet-skill",
+    "D": "neon-skill",
+    "E": "astra-base",
+    "F": "sonnet-base"
+  },
+  "02": {
+    "A": "neon-skill",
+    "B": "neon-base",
+    "C": "sonnet-skill",
+    "D": "astra-skill",
+    "E": "sonnet-base",
+    "F": "astra-base"
+  },
+  "03": {
+    "A": "sonnet-base",
+    "B": "neon-skill",
+    "C": "astra-base",
+    "D": "sonnet-skill",
+    "E": "astra-skill",
+    "F": "neon-base"
+  },
+  "04": {
+    "A": "neon-base",
+    "B": "neon-skill",
+    "C": "astra-skill",
+    "D": "sonnet-skill",
+    "E": "astra-base",
+    "F": "sonnet-base"
+  },
+  "05": {
+    "A": "neon-skill",
+    "B": "sonnet-base",
+    "C": "astra-base",
+    "D": "neon-base",
+    "E": "astra-skill",
+    "F": "sonnet-skill"
+  },
+  "06": {
+    "A": "neon-skill",
+    "B": "sonnet-skill",
+    "C": "neon-base",
+    "D": "astra-skill",
+    "E": "sonnet-base",
+    "F": "astra-base"
+  },
+  "07": {
+    "A": "sonnet-skill",
+    "B": "sonnet-base",
+    "C": "neon-skill",
+    "D": "astra-base",
+    "E": "astra-skill",
+    "F": "neon-base"
+  },
+  "08": {
+    "A": "sonnet-base",
+    "B": "sonnet-skill",
+    "C": "astra-skill",
+    "D": "astra-base",
+    "E": "neon-skill",
+    "F": "neon-base"
+  },
+  "09": {
+    "A": "astra-base",
+    "B": "sonnet-base",
+    "C": "neon-skill",
+    "D": "astra-skill",
+    "E": "neon-base",
+    "F": "sonnet-skill"
+  },
+  "10": {
+    "A": "astra-base",
+    "B": "astra-skill",
+    "C": "neon-base",
+    "D": "neon-skill",
+    "E": "sonnet-skill",
+    "F": "sonnet-base"
+  },
+  "11": {
+    "A": "astra-skill",
+    "B": "neon-skill",
+    "C": "sonnet-base",
+    "D": "neon-base",
+    "E": "sonnet-skill",
+    "F": "astra-base"
+  },
+  "12": {
+    "A": "sonnet-skill",
+    "B": "astra-skill",
+    "C": "astra-base",
+    "D": "neon-base",
+    "E": "sonnet-base",
+    "F": "neon-skill"
+  },
+  "13": {
+    "A": "sonnet-base",
+    "B": "sonnet-skill",
+    "C": "astra-base",
+    "D": "neon-skill",
+    "E": "astra-skill",
+    "F": "neon-base"
+  },
+  "14": {
+    "A": "astra-base",
+    "B": "sonnet-skill",
+    "C": "neon-skill",
+    "D": "astra-skill",
+    "E": "sonnet-base",
+    "F": "neon-base"
+  },
+  "15": {
+    "A": "neon-skill",
+    "B": "sonnet-skill",
+    "C": "astra-skill",
+    "D": "astra-base",
+    "E": "neon-base",
+    "F": "sonnet-base"
+  },
+  "16": {
+    "A": "sonnet-skill",
+    "B": "neon-skill",
+    "C": "astra-base",
+    "D": "astra-skill",
+    "E": "neon-base",
+    "F": "sonnet-base"
+  },
+  "17": {
+    "A": "sonnet-skill",
+    "B": "neon-skill",
+    "C": "neon-base",
+    "D": "sonnet-base",
+    "E": "astra-skill",
+    "F": "astra-base"
+  },
+  "18": {
+    "A": "astra-skill",
+    "B": "astra-base",
+    "C": "neon-skill",
+    "D": "neon-base",
+    "E": "sonnet-skill",
+    "F": "sonnet-base"
+  },
+  "19": {
+    "A": "sonnet-base",
+    "B": "astra-skill",
+    "C": "neon-skill",
+    "D": "neon-base",
+    "E": "sonnet-skill",
+    "F": "astra-base"
+  },
+  "20": {
+    "A": "neon-skill",
+    "B": "astra-skill",
+    "C": "astra-base",
+    "D": "neon-base",
+    "E": "sonnet-skill",
+    "F": "sonnet-base"
+  },
+  "21": {
+    "A": "astra-base",
+    "B": "sonnet-base",
+    "C": "neon-base",
+    "D": "astra-skill",
+    "E": "sonnet-skill",
+    "F": "neon-skill"
+  },
+  "22": {
+    "A": "neon-base",
+    "B": "sonnet-base",
+    "C": "neon-skill",
+    "D": "sonnet-skill",
+    "E": "astra-skill",
+    "F": "astra-base"
+  },
+  "23": {
+    "A": "neon-base",
+    "B": "sonnet-skill",
+    "C": "astra-base",
+    "D": "neon-skill",
+    "E": "sonnet-base",
+    "F": "astra-skill"
+  },
+  "24": {
+    "A": "neon-skill",
+    "B": "astra-base",
+    "C": "astra-skill",
+    "D": "neon-base",
+    "E": "sonnet-base",
+    "F": "sonnet-skill"
+  }
+}

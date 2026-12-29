@@ -1,0 +1,9 @@
+Rewrite this settings panel for clarity and brevity. Return only the finished UI in screen order.
+
+Workspace settings / Drafts
+Information about your drafts
+Here you can review information about how your drafts are handled by this workspace.
+Done
+
+This panel is read-only. The workspace owns saved drafts, including after you leave. Admins can manage saved drafts after you leave. While your account is active only you can read them.
+During suspension admins can also read saved drafts.

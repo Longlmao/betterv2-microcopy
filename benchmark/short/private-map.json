@@ -1,0 +1,194 @@
+{
+  "01": {
+    "A": "neon-final",
+    "B": "neon-short",
+    "C": "astra-short",
+    "D": "sonnet-final",
+    "E": "sonnet-short",
+    "F": "astra-final"
+  },
+  "02": {
+    "A": "sonnet-final",
+    "B": "sonnet-short",
+    "C": "neon-short",
+    "D": "astra-final",
+    "E": "astra-short",
+    "F": "neon-final"
+  },
+  "03": {
+    "A": "astra-final",
+    "B": "neon-final",
+    "C": "sonnet-short",
+    "D": "astra-short",
+    "E": "neon-short",
+    "F": "sonnet-final"
+  },
+  "04": {
+    "A": "astra-short",
+    "B": "neon-final",
+    "C": "sonnet-short",
+    "D": "sonnet-final",
+    "E": "neon-short",
+    "F": "astra-final"
+  },
+  "05": {
+    "A": "sonnet-short",
+    "B": "neon-short",
+    "C": "astra-final",
+    "D": "neon-final",
+    "E": "sonnet-final",
+    "F": "astra-short"
+  },
+  "06": {
+    "A": "neon-short",
+    "B": "sonnet-short",
+    "C": "astra-short",
+    "D": "sonnet-final",
+    "E": "neon-final",
+    "F": "astra-final"
+  },
+  "07": {
+    "A": "sonnet-final",
+    "B": "astra-short",
+    "C": "astra-final",
+    "D": "sonnet-short",
+    "E": "neon-short",
+    "F": "neon-final"
+  },
+  "08": {
+    "A": "astra-final",
+    "B": "neon-short",
+    "C": "sonnet-final",
+    "D": "astra-short",
+    "E": "neon-final",
+    "F": "sonnet-short"
+  },
+  "09": {
+    "A": "neon-final",
+    "B": "astra-short",
+    "C": "sonnet-short",
+    "D": "sonnet-final",
+    "E": "neon-short",
+    "F": "astra-final"
+  },
+  "10": {
+    "A": "astra-short",
+    "B": "sonnet-short",
+    "C": "neon-short",
+    "D": "astra-final",
+    "E": "neon-final",
+    "F": "sonnet-final"
+  },
+  "11": {
+    "A": "neon-final",
+    "B": "sonnet-short",
+    "C": "astra-short",
+    "D": "neon-short",
+    "E": "sonnet-final",
+    "F": "astra-final"
+  },
+  "12": {
+    "A": "astra-final",
+    "B": "sonnet-final",
+    "C": "neon-short",
+    "D": "sonnet-short",
+    "E": "astra-short",
+    "F": "neon-final"
+  },
+  "13": {
+    "A": "astra-final",
+    "B": "neon-final",
+    "C": "sonnet-short",
+    "D": "astra-short",
+    "E": "neon-short",
+    "F": "sonnet-final"
+  },
+  "14": {
+    "A": "sonnet-short",
+    "B": "astra-short",
+    "C": "neon-final",
+    "D": "neon-short",
+    "E": "astra-final",
+    "F": "sonnet-final"
+  },
+  "15": {
+    "A": "astra-final",
+    "B": "sonnet-final",
+    "C": "neon-final",
+    "D": "astra-short",
+    "E": "neon-short",
+    "F": "sonnet-short"
+  },
+  "16": {
+    "A": "astra-short",
+    "B": "sonnet-short",
+    "C": "neon-short",
+    "D": "neon-final",
+    "E": "sonnet-final",
+    "F": "astra-final"
+  },
+  "17": {
+    "A": "sonnet-final",
+    "B": "astra-final",
+    "C": "neon-final",
+    "D": "sonnet-short",
+    "E": "astra-short",
+    "F": "neon-short"
+  },
+  "18": {
+    "A": "sonnet-short",
+    "B": "astra-final",
+    "C": "sonnet-final",
+    "D": "astra-short",
+    "E": "neon-final",
+    "F": "neon-short"
+  },
+  "19": {
+    "A": "astra-final",
+    "B": "sonnet-short",
+    "C": "neon-final",
+    "D": "neon-short",
+    "E": "astra-short",
+    "F": "sonnet-final"
+  },
+  "20": {
+    "A": "neon-short",
+    "B": "neon-final",
+    "C": "astra-short",
+    "D": "sonnet-final",
+    "E": "astra-final",
+    "F": "sonnet-short"
+  },
+  "21": {
+    "A": "neon-final",
+    "B": "sonnet-short",
+    "C": "astra-final",
+    "D": "sonnet-final",
+    "E": "astra-short",
+    "F": "neon-short"
+  },
+  "22": {
+    "A": "sonnet-final",
+    "B": "astra-final",
+    "C": "neon-final",
+    "D": "neon-short",
+    "E": "sonnet-short",
+    "F": "astra-short"
+  },
+  "23": {
+    "A": "astra-short",
+    "B": "neon-short",
+    "C": "sonnet-short",
+    "D": "neon-final",
+    "E": "astra-final",
+    "F": "sonnet-final"
+  },
+  "24": {
+    "A": "sonnet-final",
+    "B": "neon-final",
+    "C": "sonnet-short",
+    "D": "astra-short",
+    "E": "neon-short",
+    "F": "astra-final"
+  }
+}

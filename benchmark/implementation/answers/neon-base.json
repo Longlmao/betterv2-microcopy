@@ -1,0 +1,36 @@
+{
+  "publish": {
+    "title": "Publish {report}?",
+    "body": "All members of {space}, including guests, can read it right away. Only staff can see its attachments.",
+    "cancel": "Cancel",
+    "submit": "Publish"
+  },
+  "reminder": {
+    "title": "Preview reminder for {count, plural, one {# person} other {# people}}?",
+    "body": "Only members who haven't responded are included. Nothing is sent until the next screen.",
+    "cancel": "Cancel",
+    "submit": "Preview email"
+  },
+  "device": {
+    "title": "Remove {album} from this phone?",
+    "body": "This only removes the offline copy. Copies on the server and your other devices stay intact.",
+    "cancel": "Cancel",
+    "submit": "Remove"
+  },
+  "upload": {
+    "title": "Upload paused",
+    "body": "Your phone has no connection, so {file} can't finish uploading right now. No work is lost, and it will resume automatically once you're back online.",
+    "submit": "Open network settings"
+  },
+  "offline": {
+    "title": "Saved offline",
+    "body": "Your edits to {note} are saved on this device and will sync automatically when you reconnect. Teammates won't see them until then.",
+    "dismiss": "Got it"
+  },
+  "link": {
+    "title": "Share {board}",
+    "body": "Anyone with this link already has view-only access. Copying it won't change permissions.",
+    "submit": "Copy link",
+    "closeLabel": "Close share dialog"
+  }
+}

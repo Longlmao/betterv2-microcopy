@@ -1,0 +1,7 @@
+Edit this file dialog for clarity and brevity. Return only the finished dialog in screen order. Keep both actions.
+
+Delete “Budget.csv”?
+Cancel | Delete
+
+This affects the selected file only. Cancel leaves it unchanged.
+Delete permanently erases it. It cannot be restored.

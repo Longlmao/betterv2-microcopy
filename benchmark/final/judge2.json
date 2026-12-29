@@ -1,0 +1,226 @@
+{
+  "10": {
+    "fail": {},
+    "preferred": [
+      "B",
+      "C"
+    ],
+    "why": "Short sentences lead with the access date and give the invoice separate emphasis."
+  },
+  "11": {
+    "fail": {
+      "C": "Omits the ten-second delay.",
+      "E": "Omits the ten-second delay."
+    },
+    "preferred": [
+      "B",
+      "D",
+      "F"
+    ],
+    "why": "Each states the recipient and delay once, directly above Undo."
+  },
+  "12": {
+    "fail": {
+      "B": "Sent does not confirm delivery.",
+      "D": "Sent does not confirm delivery."
+    },
+    "preferred": [
+      "A",
+      "C",
+      "E",
+      "F"
+    ],
+    "why": "All four confirm delivery directly."
+  },
+  "13": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical, with a clear commit label and no redundant instructions."
+  },
+  "14": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All preserve the original dialog exactly."
+  },
+  "15": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "why": "The brief first-use message leads directly to the action."
+  },
+  "16": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All identify filters as the cause without repeating the count."
+  },
+  "17": {
+    "fail": {
+      "A": "Omits CSV.",
+      "F": "Says the export ignores the four selected rows, contradicting inclusion of every match."
+    },
+    "preferred": [
+      "B"
+    ],
+    "why": "It states that checked customers are included along with the rest and keeps the button specific."
+  },
+  "18": {
+    "fail": {
+      "D": "Omits CSV."
+    },
+    "preferred": [
+      "F"
+    ],
+    "why": "The title and button agree on the four customers, leaving the body for hidden data and delivery."
+  },
+  "19": {
+    "fail": {},
+    "preferred": [
+      "C"
+    ],
+    "why": "The cause is explicit and the short action clearly invites comparison."
+  },
+  "20": {
+    "fail": {
+      "D": "Permanence is clear but the immediate timing is missing."
+    },
+    "preferred": [
+      "A"
+    ],
+    "why": "It ties the irreversible change directly to the overwrite action and names both versions."
+  },
+  "21": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "The short warning and explicit dismissal label make both outcomes clear."
+  },
+  "22": {
+    "fail": {},
+    "preferred": [
+      "C",
+      "F"
+    ],
+    "why": "The question names the relevant flag setting and both possible cutoffs."
+  },
+  "23": {
+    "fail": {
+      "F": "Omits the admin-only billing restriction."
+    },
+    "preferred": [
+      "D"
+    ],
+    "why": "It identifies the role change and who pays, with a separate line for cost."
+  },
+  "24": {
+    "fail": {
+      "B": "Omits the admin-only billing restriction."
+    },
+    "preferred": [
+      "C"
+    ],
+    "why": "It gives the seat and cost their own line and clearly names Jo in the action."
+  },
+  "01": {
+    "fail": {},
+    "preferred": [
+      "B"
+    ],
+    "why": "The list separates the consequences and the visible close guidance explains how to defer."
+  },
+  "02": {
+    "fail": {},
+    "preferred": [
+      "D"
+    ],
+    "why": "It neatly separates what members see on request from when access starts."
+  },
+  "03": {
+    "fail": {},
+    "preferred": [
+      "D"
+    ],
+    "why": "Ownership comes first, followed by reading and management rights in chronological order."
+  },
+  "04": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "Parallel lines make each account state easy to scan."
+  },
+  "05": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical direct commands name the format."
+  },
+  "06": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical commands signal the next choice."
+  },
+  "07": {
+    "fail": {
+      "D": "Limits the recovery cutoff to the user emptying Trash."
+    },
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "why": "The identical alternatives state the recovery window precisely."
+  },
+  "08": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "A short warning makes recovery impossible regardless of who tries."
+  },
+  "09": {
+    "fail": {},
+    "preferred": [
+      "E"
+    ],
+    "why": "It makes the early loss of paid access explicit and puts the outstanding invoice on its own line."
+  }
+}

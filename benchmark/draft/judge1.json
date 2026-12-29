@@ -1,0 +1,239 @@
+{
+ "01": {
+  "fail": {},
+  "preferred": [
+   "E",
+   "C"
+  ],
+  "why": "Complete and compact in natural prose, with the suspension and departure rights in one sentence."
+ },
+ "02": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "E"
+  ],
+  "why": "Shortest clear versions that separate immediate visibility from approval-gated access."
+ },
+ "03": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D"
+  ],
+  "why": "Each fact is stated once, without filler."
+ },
+ "04": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "E"
+  ],
+  "why": "A's state list scans fastest; E is clear compact prose."
+ },
+ "05": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical."
+ },
+ "06": {
+  "fail": {},
+  "preferred": [
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "'Paste as…' is shortest and follows the palette's ellipsis convention."
+ },
+ "07": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "E",
+   "F"
+  ],
+  "why": "Neutral 'until Trash is emptied' does not assume who empties it; D is acceptable."
+ },
+ "08": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Shortest plain statement of no recovery."
+ },
+ "09": {
+  "fail": {
+   "F": "Never states that Pro will not renew."
+  },
+  "preferred": [
+   "B"
+  ],
+  "why": "Most concise version with every fact."
+ },
+ "10": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B"
+  ],
+  "why": "Plain, short sentences in a sensible order."
+ },
+ "11": {
+  "fail": {
+   "C": "Omits the 10-second delay or undo window.",
+   "D": "Omits the 10-second delay or undo window."
+  },
+  "preferred": [
+   "A"
+  ],
+  "why": "Full sentence that clearly says the message is still pending."
+ },
+ "12": {
+  "fail": {
+   "D": "'Sent' does not confirm delivery.",
+   "E": "'Sent' does not confirm delivery."
+  },
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "F"
+  ],
+  "why": "Identical apart from a final period."
+ },
+ "13": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical."
+ },
+ "14": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical and preserve the original exactly."
+ },
+ "15": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "F"
+  ],
+  "why": "E's helper line is allowed but redundant."
+ },
+ "16": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "D",
+   "F"
+  ],
+  "why": "One line names the filters as the cause without repeating the count."
+ },
+ "17": {
+  "fail": {
+   "A": "Never says the export is CSV.",
+   "D": "Never says the export is CSV."
+  },
+  "preferred": [
+   "C",
+   "E"
+  ],
+  "why": "Clear that selection is ignored, with little repetition."
+ },
+ "18": {
+  "fail": {
+   "E": "Never says the export is CSV.",
+   "F": "Never says the export is CSV."
+  },
+  "preferred": [
+   "A",
+   "D"
+  ],
+  "why": "Clear about the selected-only scope without much repetition."
+ },
+ "19": {
+  "fail": {},
+  "preferred": [
+   "E",
+   "F"
+  ],
+  "why": "Short and scannable; the comparison reassurance is not needed."
+ },
+ "20": {
+  "fail": {
+   "C": "'Your edits will immediately replace the server version' reads as automatic, not conditional on the action, contradicting that edits are still local only."
+  },
+  "preferred": [
+   "A",
+   "D"
+  ],
+  "why": "Compact and ties immediate, unrecoverable replacement to overwriting. F passes on implied immediacy."
+ },
+ "21": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D",
+   "E"
+  ],
+  "why": "Single plain permanence line and an explicit delete action."
+ },
+ "22": {
+  "fail": {},
+  "preferred": [
+   "E",
+   "F"
+  ],
+  "why": "Asks exactly about the current flag setting; D passes but adds a date follow-up."
+ },
+ "23": {
+  "fail": {
+   "E": "Omits that only admins control billing."
+  },
+  "preferred": [
+   "B",
+   "A"
+  ],
+  "why": "Cost first or compactly stated, with no repeated role information."
+ },
+ "24": {
+  "fail": {
+   "E": "Omits that only admins control billing."
+  },
+  "preferred": [
+   "D",
+   "C"
+  ],
+  "why": "Compact and states why there is no extra cost."
+ }
+}

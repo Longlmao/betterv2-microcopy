@@ -1,0 +1,230 @@
+{
+ "01": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "D"
+  ],
+  "why": "Compact prose covering every consequence once, with no repeated phrasing."
+ },
+ "02": {
+  "fail": {},
+  "preferred": [
+   "B"
+  ],
+  "why": "Leads with the approval condition and immediate visibility in the fewest words."
+ },
+ "03": {
+  "fail": {},
+  "preferred": [
+   "D"
+  ],
+  "why": "Shortest and cleanest: ownership first, then access and management, with no extra heading."
+ },
+ "04": {
+  "fail": {},
+  "preferred": [
+   "E"
+  ],
+  "why": "Follows the account states in order in short prose with no redundant heading."
+ },
+ "05": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical."
+ },
+ "06": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical."
+ },
+ "07": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "E",
+   "F"
+  ],
+  "why": "Identical and neutral about who empties Trash; D assumes it is the user."
+ },
+ "08": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "F"
+  ],
+  "why": "Shortest plain statement of no recovery."
+ },
+ "09": {
+  "fail": {},
+  "preferred": [
+   "A"
+  ],
+  "why": "States immediate loss, nonrenewal, refund and invoice most directly."
+ },
+ "10": {
+  "fail": {},
+  "preferred": [
+   "B",
+   "C"
+  ],
+  "why": "Short, plain sentences with the invoice set apart."
+ },
+ "11": {
+  "fail": {
+   "C": "Omits the 10-second delay or undo window.",
+   "E": "Omits the 10-second delay or undo window."
+  },
+  "preferred": [
+   "B",
+   "D",
+   "F"
+  ],
+  "why": "Shortest wording that keeps the delay and Undo."
+ },
+ "12": {
+  "fail": {
+   "B": "'Sent' does not confirm delivery.",
+   "D": "'Sent' does not confirm delivery."
+  },
+  "preferred": [
+   "A",
+   "C",
+   "E",
+   "F"
+  ],
+  "why": "Plainly confirms delivery; differences are punctuation only."
+ },
+ "13": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical."
+ },
+ "14": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "All identical; exact preservation."
+ },
+ "15": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Empty state and action with no unneeded helper."
+ },
+ "16": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D",
+   "E",
+   "F"
+  ],
+  "why": "States the filter cause and action without the unneeded project count."
+ },
+ "17": {
+  "fail": {
+   "A": "Omits the CSV format."
+  },
+  "preferred": [
+   "B",
+   "C"
+  ],
+  "why": "Compact, with format, scope, hidden column and expiry all clear."
+ },
+ "18": {
+  "fail": {
+   "D": "Omits the CSV format."
+  },
+  "preferred": [
+   "F"
+  ],
+  "why": "Says the selected count, format and Email column without repetition."
+ },
+ "19": {
+  "fail": {},
+  "preferred": [
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Short cause and local-only state followed by a brief action."
+ },
+ "20": {
+  "fail": {
+   "B": "'Your edits will immediately replace the server version' is unconditional, as if it happens without the action, contradicting that edits are local only."
+  },
+  "preferred": [
+   "C",
+   "E"
+  ],
+  "why": "Clearly ties immediate, unrecoverable replacement to overwriting, concisely."
+ },
+ "21": {
+  "fail": {},
+  "preferred": [
+   "F"
+  ],
+  "why": "Natural short body and a close name that says nothing is deleted."
+ },
+ "22": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "E",
+   "F"
+  ],
+  "why": "Direct single question; C and F tie it to the unknown flag, E is shortest."
+ },
+ "23": {
+  "fail": {
+   "F": "Omits that only admins control billing."
+  },
+  "preferred": [
+   "E"
+  ],
+  "why": "Puts the charge first and covers permissions concisely."
+ },
+ "24": {
+  "fail": {
+   "B": "Omits that only admins control billing."
+  },
+  "preferred": [
+   "A"
+  ],
+  "why": "Shortest complete version: seat, cost, permissions, billing control."
+ }
+}

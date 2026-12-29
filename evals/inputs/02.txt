@@ -1,0 +1,17 @@
+Rewrite this workspace invitation dialog for clarity and brevity. Return one version in screen order, including the accessible name of the close icon and the button labels. Keep the existing actions. You can change the grouping and wording.
+
+The dialog opens over Weekly notes in the workspace named Personal. The invitation is for the signed-in account.
+
+Current dialog
+×
+Join Acme?
+Alice invited bob@acme.example. Acme pays for your membership and owns all notes here, including drafts.
+Administrators can inspect saved drafts during suspension and manage them after you leave. Personal stays separate.
+Decline | Accept
+
+Product behavior
+Access: Selecting Accept sends a request. Membership and access start only if an admin approves it.
+Selecting Accept immediately makes your name and profile photo visible to all Acme members.
+Acme pays for membership and owns every note in Acme, including drafts. Notes in Personal stay separate.
+Acme admins can read your saved Acme drafts while your Acme account is suspended and manage those saved drafts after you leave Acme.
+Decline rejects the invitation. Closing leaves it open for later.

@@ -1,0 +1,9 @@
+Rewrite this confirmation for clarity and brevity. Return only the finished UI in screen order. Keep both actions.
+
+Billing / Pro
+Are you sure you want to cancel your current subscription?
+Please confirm your choice below to proceed with the cancellation of your subscription.
+Keep Pro | Confirm
+
+Today is January 8. The paid period ends January 31. Cancellation stops renewal. There is no refund. A $12 usage invoice is still due February 1.
+Pro access ends immediately on cancellation.

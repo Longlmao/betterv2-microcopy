@@ -1,0 +1,1 @@
+Improve the English UI strings for this product. Check the behavior in actions.js. Edit only en.json in place. Keep the existing schema and interpolation, with the same variables in each dialog. The UI skips an empty body. Use sentence case. Preserve accessibility. Return only a short completion note.

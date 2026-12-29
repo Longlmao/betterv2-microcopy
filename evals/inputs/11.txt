@@ -1,0 +1,4 @@
+Rewrite this status message and any available action. Return only the finished UI in screen order.
+
+The composer has closed. The user pressed Send on one message to Lee. Current toast reads “Your message has been successfully processed by our system.”
+Delivery waits 10 seconds. Undo cancels sending during that window. The toast disappears when delivery starts.

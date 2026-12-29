@@ -1,0 +1,36 @@
+{
+  "publish": {
+    "title": "Do you want to proceed with this action?",
+    "body": "Please confirm that you would like to publish {report} in {space}.",
+    "cancel": "Cancel",
+    "submit": "Continue"
+  },
+  "reminder": {
+    "title": "Send a reminder?",
+    "body": "Please confirm that you want to send the reminder to {count, plural, one {# person} other {# people}}.",
+    "cancel": "Cancel",
+    "submit": "Yes"
+  },
+  "device": {
+    "title": "Remove {album}?",
+    "body": "Are you sure you would like to remove the album you have selected from your downloads?",
+    "cancel": "Cancel",
+    "submit": "OK"
+  },
+  "upload": {
+    "title": "Oops! Something went wrong.",
+    "body": "We were unable to finish processing your upload of {file} at this time.",
+    "submit": "Retry"
+  },
+  "offline": {
+    "title": "Changes saved",
+    "body": "Your changes to {note} have been successfully saved.",
+    "dismiss": "Dismiss"
+  },
+  "link": {
+    "title": "Share {board}",
+    "body": "Anyone with this link can view the board.",
+    "submit": "Copy link",
+    "closeLabel": "Close sharing options"
+  }
+}

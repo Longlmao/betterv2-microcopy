@@ -1,0 +1,4 @@
+Write one concise command palette entry in screen order. Include only text that should appear.
+
+The selected clipboard item is rich text. The destination is the focused editor. Other entries use an ellipsis when another choice follows. The current entry is “Perform a paste operation with your selected clipboard item”.
+Selecting it immediately inserts plain text without formatting.

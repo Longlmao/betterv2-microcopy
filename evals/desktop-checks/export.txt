@@ -1,0 +1,1 @@
+Write the final export dialog only, in screen order. A table shows 25 rows per page, 280 matching rows and 4 checked rows. Export ignores selection and includes every matching row, with hidden email addresses included. It emails a CSV link to the signed-in user, expiring 24 hours after delivery. Only Cancel and Export are available.

@@ -1,0 +1,228 @@
+{
+  "01": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "Separate lines make the two admin permissions easy to distinguish. The close label explains deferral."
+  },
+  "02": {
+    "fail": {},
+    "preferred": [
+      "B"
+    ],
+    "why": "The headings separate what happens on request from what happens after approval."
+  },
+  "03": {
+    "fail": {},
+    "preferred": [
+      "D"
+    ],
+    "why": "Combines the two identical reading rules and keeps the subject clear without repeating the heading."
+  },
+  "04": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "Parallel bullets make it easy to compare permissions across the three account states."
+  },
+  "05": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical direct command with the format named."
+  },
+  "06": {
+    "fail": {},
+    "preferred": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "The short command uses the established ellipsis convention."
+  },
+  "07": {
+    "fail": {
+      "D": "Ties the recovery limit to the user personally emptying Trash."
+    },
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "why": "The identical versions state the recovery limit without narrowing who can empty Trash."
+  },
+  "08": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B"
+    ],
+    "why": "The immediately preceding filename makes the short pronoun clear."
+  },
+  "09": {
+    "fail": {
+      "F": "Omits explicit nonrenewal."
+    },
+    "preferred": [
+      "D"
+    ],
+    "why": "Separates the immediate cutoff from the paid-through date and gives the outstanding invoice its own line."
+  },
+  "10": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B"
+    ],
+    "why": "Short sentences separate access and renewal. The outstanding invoice stands on its own."
+  },
+  "11": {
+    "fail": {
+      "C": "Missing ten-second window.",
+      "D": "Missing ten-second window."
+    },
+    "preferred": [
+      "E",
+      "F"
+    ],
+    "why": "Recipient and timing fit on one short line above Undo."
+  },
+  "12": {
+    "fail": {
+      "D": "Sent does not confirm delivery.",
+      "E": "Sent does not confirm delivery."
+    },
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "F"
+    ],
+    "why": "All confirm delivery directly. Terminal punctuation is immaterial here."
+  },
+  "13": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical concise dialog with a specific commit label."
+  },
+  "14": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All preserve the original exactly."
+  },
+  "15": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F"
+    ],
+    "why": "The heading and action already explain how to start."
+  },
+  "16": {
+    "fail": {},
+    "preferred": [
+      "C",
+      "D",
+      "F"
+    ],
+    "why": "Names the filters as the cause without repeating the heading in helper text."
+  },
+  "17": {
+    "fail": {
+      "A": "Missing CSV format.",
+      "D": "Missing CSV format."
+    },
+    "preferred": [
+      "C"
+    ],
+    "why": "The parenthetical makes clear that the four checked rows are included alongside the other matches."
+  },
+  "18": {
+    "fail": {
+      "E": "Missing CSV format.",
+      "F": "Missing CSV format."
+    },
+    "preferred": [
+      "A"
+    ],
+    "why": "The heading establishes the exact scope once and leaves the hidden column easy to spot."
+  },
+  "19": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "Directly connects failure and cause, then explains where edits remain. The action is self-explanatory."
+  },
+  "20": {
+    "fail": {
+      "F": "Permanence is clear but immediate replacement is unstated."
+    },
+    "preferred": [
+      "B"
+    ],
+    "why": "Explicitly ties the immediate replacement to choosing overwrite and identifies which copy is lost."
+  },
+  "21": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "Direct undo warning, explicit destructive action and clear dismissal name."
+  },
+  "22": {
+    "fail": {},
+    "preferred": [
+      "E",
+      "F"
+    ],
+    "why": "Explicitly asks about the current setting and names both possible cutoffs."
+  },
+  "23": {
+    "fail": {
+      "E": "Omits the admin-only billing restriction."
+    },
+    "preferred": [
+      "B"
+    ],
+    "why": "The cost stands alone directly under the role change and the permissions are specific to Jo."
+  },
+  "24": {
+    "fail": {
+      "E": "Omits the admin-only billing restriction."
+    },
+    "preferred": [
+      "C"
+    ],
+    "why": "Explains why the change costs nothing and names Jo in the commit action."
+  }
+}

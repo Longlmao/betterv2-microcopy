@@ -1,0 +1,213 @@
+{
+  "10": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "D"
+    ],
+    "why": "Both lead with the last day of access and separate the remaining bill."
+  },
+  "11": {
+    "fail": {},
+    "preferred": [
+      "C",
+      "E",
+      "F"
+    ],
+    "why": "The short toast puts the recipient and delay together beside Undo."
+  },
+  "12": {
+    "fail": {
+      "D": "Sent does not confirm delivery."
+    },
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "why": "All clearly confirm delivery in four words."
+  },
+  "13": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All use the same clear action and selected value."
+  },
+  "14": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All preserve the original dialog exactly."
+  },
+  "15": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "D",
+      "F"
+    ],
+    "why": "Yet conveys first use and the button supplies the next step."
+  },
+  "16": {
+    "fail": {},
+    "preferred": [
+      "B",
+      "E",
+      "F"
+    ],
+    "why": "The one-line explanation connects the empty result to the visible filters."
+  },
+  "17": {
+    "fail": {
+      "D": "Missing CSV format."
+    },
+    "preferred": [
+      "A"
+    ],
+    "why": "The wording makes it clear that the four checked rows are included alongside the other matches."
+  },
+  "18": {
+    "fail": {
+      "A": "Missing CSV format."
+    },
+    "preferred": [
+      "C"
+    ],
+    "why": "The selection and format are clear in the title and the button confirms the count."
+  },
+  "19": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "The headline gives the cause and the action is easy to scan."
+  },
+  "20": {
+    "fail": {},
+    "preferred": [
+      "C"
+    ],
+    "why": "Separate sentences spell out what replaces the server copy and what is lost."
+  },
+  "21": {
+    "fail": {},
+    "preferred": [
+      "D"
+    ],
+    "why": "The brief warning and explicit close label clarify both outcomes."
+  },
+  "22": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "It asks directly which cutoff applies to this plan."
+  },
+  "23": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "The title identifies the role change, the cost has its own line and the button names Jo."
+  },
+  "24": {
+    "fail": {},
+    "preferred": [
+      "D"
+    ],
+    "why": "Available paid seat reads naturally and the action names the person and role."
+  },
+  "01": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "Separate sentences make the two admin permissions easy to distinguish."
+  },
+  "02": {
+    "fail": {},
+    "preferred": [
+      "E"
+    ],
+    "why": "The request and approval sentences make the timing of profile visibility and access clear."
+  },
+  "03": {
+    "fail": {},
+    "preferred": [
+      "A"
+    ],
+    "why": "The panel leads with ownership and then covers access in chronological order."
+  },
+  "04": {
+    "fail": {},
+    "preferred": [
+      "E"
+    ],
+    "why": "The bullets make it easy to find the rule for each account state."
+  },
+  "05": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical direct commands name the resulting format."
+  },
+  "06": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "All use the same concise picker convention."
+  },
+  "07": {
+    "fail": {},
+    "preferred": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "why": "Identical dialogs pair the destination with the restoration deadline."
+  },
+  "08": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "The active warning is short and the file reference is clear."
+  },
+  "09": {
+    "fail": {},
+    "preferred": [
+      "F"
+    ],
+    "why": "It explains the loss of paid time and gives the outstanding invoice its own line."
+  }
+}

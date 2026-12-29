@@ -1,0 +1,1 @@
+Write only the confirmation dialog for changing Jo from Viewer to Editor in Studio. A viewer seat is free. Confirming adds $18 per month immediately and allows editing all shared projects and spending team credits. Billing settings stay admin-only. The two actions are cancel and apply.

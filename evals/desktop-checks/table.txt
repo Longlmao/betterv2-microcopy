@@ -1,0 +1,1 @@
+Write only the central empty state for a desktop task table. The visible toolbar says “0 of 418 tasks” and shows two active filter chips. The only action in the empty state resets both filters. The user cannot create tasks.
