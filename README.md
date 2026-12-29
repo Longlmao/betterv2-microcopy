@@ -39,3 +39,7 @@ On 24 English tasks across three models, two AI reviewers accepted 61 of 72 answ
 Describe the screen and the actual outcome. Change one fact in a second version. Keep the predictions a reader should make separate from the prompt. Use invented data and omit private screenshots.
 
 Edit SKILL.md, refresh prompt.md from its body, and run `python3 check.py`. Keep tested versions in the benchmark unchanged so earlier results remain auditable.
+
+## License
+
+[Zero-Clause BSD (0BSD)](LICENSE). You can use, modify, and redistribute this project, including commercially, without attribution. Third-party materials linked in the research and credits retain their own terms.
