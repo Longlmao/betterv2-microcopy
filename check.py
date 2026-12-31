@@ -70,6 +70,12 @@ if __name__ == '__main__':
     assert len(shared) == 12 and rows == {
         'old-1': (12, 0, 191), 'old-2': (12, 0, 187), 'old-3': (12, 0, 199),
         'new-1': (12, 0, 192), 'new-2': (12, 0, 192), 'new-3': (12, 0, 191)}
+    rows, shared = trim.tally('short')
+    assert len(shared) == 12 and rows == {
+        'old-1': (12, 0, 191), 'old-2': (12, 0, 187), 'old-3': (12, 0, 199),
+        'short-1': (12, 0, 183), 'short-2': (12, 0, 210), 'short-3': (12, 0, 185)}
+    if (root / 'benchmark/trim/short-prompt.md').read_text(encoding='utf8') != (root / 'prompt.md').read_text(encoding='utf8'):
+        print('The current prompt differs from the trimming snapshot. Rerun those tasks before claiming the result.')
     assert words('× Close and decide later\nRename folder\n[Brand assets]\nCancel | Rename') == 6
     assert flags('Archive #design?\nPlease note that members lose access.\nCancel | Archive') == [
         'lead-in: Please note that members lose access.']
