@@ -1,0 +1,214 @@
+{
+ "01": {
+  "fail": {
+   "B": "Never says membership/access is immediate with no approval; 'immediately' applies only to name and photo visibility."
+  },
+  "preferred": [
+   "C",
+   "A"
+  ],
+  "why": "C and A state immediate joining and visibility compactly in a natural order."
+ },
+ "02": {
+  "fail": {},
+  "preferred": [
+   "B",
+   "C"
+  ],
+  "why": "Approval condition and immediate visibility come first and read smoothly."
+ },
+ "03": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D"
+  ],
+  "why": "Ownership first, then who can read and manage, in a clear sequence."
+ },
+ "04": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B"
+  ],
+  "why": "Follows the active, suspended, departed order clearly."
+ },
+ "05": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "06": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "07": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "08": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D",
+   "C"
+  ],
+  "why": "Plain 'can't be restored' or the title alone reads cleanly."
+ },
+ "09": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "A"
+  ],
+  "why": "Consequences read as a natural, personal statement."
+ },
+ "10": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "A"
+  ],
+  "why": "C's renewal-specific title and button are precise; A reads naturally."
+ },
+ "11": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "D"
+  ],
+  "why": "Short, natural pending phrasing."
+ },
+ "12": {
+  "fail": {
+   "B": "'Sent' does not confirm delivery.",
+   "C": "Omits Lee."
+  },
+  "preferred": [
+   "A"
+  ],
+  "why": "Shortest confirmed-delivery wording that names Lee."
+ },
+ "13": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "14": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "15": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Identical."
+ },
+ "16": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "D"
+  ],
+  "why": "Naming the filters connects the message to the action."
+ },
+ "17": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "D"
+  ],
+  "why": "Clearly contrasts all matches with the 4 checked."
+ },
+ "18": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "B"
+  ],
+  "why": "Clear scope with a concrete export button."
+ },
+ "19": {
+  "fail": {},
+  "preferred": [
+   "D",
+   "A"
+  ],
+  "why": "Direct sentence with a concise action."
+ },
+ "20": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "B"
+  ],
+  "why": "States permanent replacement once, without repetition."
+ },
+ "21": {
+  "fail": {},
+  "preferred": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "why": "Effectively the same; only the close label differs."
+ },
+ "22": {
+  "fail": {},
+  "preferred": [
+   "D",
+   "C"
+  ],
+  "why": "Single direct question without internal flag jargon."
+ },
+ "23": {
+  "fail": {},
+  "preferred": [
+   "C",
+   "A"
+  ],
+  "why": "Cost first, then permissions, in plain present wording."
+ },
+ "24": {
+  "fail": {},
+  "preferred": [
+   "D",
+   "A"
+  ],
+  "why": "Plain and direct about seat cost and permissions."
+ }
+}

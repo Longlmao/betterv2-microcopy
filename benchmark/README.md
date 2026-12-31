@@ -40,6 +40,21 @@ A short instruction covered most cases. All three differences came from Sonnet. 
 
 The same Gemini export that split reviewers in the first comparison passed this time. The answer itself never changed. This shows how a single judgment can move the total. Keep the original 71/72 result alongside the new one. These are two readings of the same guided answers, not two independent runs of the skill.
 
+## Did it cut words?
+
+The fact scores say nothing about length, so a wordy answer can pass. [brevity.py](brevity.py) counts words only where both answers in a pair passed both reviewers. It skips case 21, a JSON file, and case 22, a question to the developer. It also ignores the close icon’s accessible name, which isn’t visible.
+
+| Model | Pairs | Without | With | Shorter | Longer |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Claude Sonnet 5.6 | 15 | 339 | 331 | 4 | 1 |
+| Gemini 4 Neon High | 19 | 543 | 513 | 10 | 4 |
+| GPT-6.3 Astra | 20 | 531 | 526 | 4 | 6 |
+| All pairs | 54 | 1,413 | 1,370 | 18 | 11 |
+
+These are the original instructions. The current SKILL.md adds a cutting pass. It [tied with the original](trim/README.md) in a smaller Claude-only test.
+
+The script also flags stock lead-ins and body sentences that only repeat an earlier line. No saved answer triggers either flag, so they can catch a regression but can’t show an improvement here. Fewer words is only better when the facts pass.
+
 ## What changed during development
 
 We first ran a [draft](draft/prompt.md) against the same prompts. Both reviewers accepted 69/72. Sonnet omitted CSV on two exports and omitted the renewal outcome on one cancellation. The [tested revision](final/prompt.md) calls out formats and separates renewal, refunds, access and outstanding charges. It also revises guidance on restrictions and repetition. Sonnet recovered those three details on the next run. Multiple rules changed and each run sampled a new answer, so we cannot isolate which edit helped.
@@ -53,10 +68,11 @@ From the repository root, with Python 3.9 or later, run
 ```sh
 python3 benchmark/score.py
 python3 benchmark/score.py --blind final > review.json
+python3 benchmark/brevity.py
 python3 benchmark/implementation/check.py
 ```
 
-The first command reads the saved judgments. The second recreates the exact anonymous packet for a new reader. Use `--blind draft` for the first round or `--blind short` for the one-sentence comparison. The scripts run offline and make no model calls.
+The first command reads the saved judgments. The second recreates the exact anonymous packet for a new reader. Use `--blind draft` for the first round or `--blind short` for the one-sentence comparison. The third counts words. The scripts run offline and make no model calls.
 
 ## Repeat the experiment
 

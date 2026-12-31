@@ -15,7 +15,9 @@ Start with the user’s task, the surrounding controls, and the actual behavior.
 
 Name the immediate action and its target. Replace a vague confirmation with the verb that distinguishes the choices. Separate requesting from joining, opening a picker from executing a command, and closing from declining. Follow the product’s terms, capitalization, shortcuts, and platform conventions.
 
-Cover the body. Read the title, current values, and controls. What could someone still misunderstand? Restore only those facts. Cut instructions that narrate the controls, repeated questions, and generic reassurance. Omit a whole text slot when it adds nothing. Leave good copy unchanged.
+Cover the body. Read the title, current values, and controls. Add a line back only if it changes what someone would choose, expect, or do next. Omit a whole text slot when it adds nothing. Leave good copy unchanged.
+
+Cut helper text that restates a label or narrates the controls, repeated questions, apologies, and generic reassurance. Start with the fact, without lead-ins such as “Please note that” or “You are about to.” Never drop who, when, or what is lost to save words.
 
 ## Keep the facts that change the decision
 

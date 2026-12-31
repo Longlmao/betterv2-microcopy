@@ -2,6 +2,8 @@
 
 A skill for coding agents that cuts unnecessary text from buttons, dialogs, and error messages while keeping the details people need to make a decision.
 
+This is a fork of [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy). It adds a short cutting pass, trimming tests, and a word count for the benchmark. The research, tests, and scores below come from the original.
+
 A rename dialog can usually skip the paragraph explaining how to rename a folder. A delete dialog still needs to say whether you can get the folder back.
 
 ![A rename dialog before and after editing. The instructions are gone, the current name stays selected, and Save changes becomes Rename.](examples/rename.png)
@@ -11,7 +13,7 @@ A rename dialog can usually skip the paragraph explaining how to rename a folder
 Run this in your project and choose your agent when prompted.
 
 ```sh
-npx skills add rileycx/better-microcopy
+npx skills add Longlmao/betterv2-microcopy
 ```
 
 The entire skill is [one Markdown file](skills/better-microcopy/SKILL.md). You can also drop it into your agent’s skills directory under `better-microcopy/SKILL.md` or [paste the instructions](prompt.md) into a chat.
@@ -22,7 +24,9 @@ Try it on a screen you’re building or reviewing.
 
 ## What the skill does
 
-It asks the agent to read the surrounding UI and check the code behind each action. Then it writes the button label first and asks what someone could still misunderstand if they read only the title and controls.
+It asks the agent to read the surrounding UI and check the code behind each action. Then it writes the button label first, covers everything except the title, current values, and controls, and adds a line back only if it changes what someone would choose, expect, or do next.
+
+It cuts descriptions that repeat a label, questions asked twice, apologies in errors, and lead-ins such as “Please note that.”
 
 Say you’ve checked four rows in a table. If the handler exports every matching customer, **Export all 280 customers** tells you something **Export** leaves out. If the file also includes a hidden email column, that’s worth a line of explanation. If the agent can’t tell which rows will be exported, it should ask.
 
@@ -37,6 +41,8 @@ That observation became a writing rule and a test. Check when access ends, wheth
 The [research notes](research/README.md) cover exports, permissions, recovery, empty states, and more. The [reading list](SOURCES.md) credits the UX writers, books, and design systems that informed the rules.
 
 ## How we tested it
+
+**These scores belong to the [original instructions](benchmark/final/prompt.md).** In a smaller Claude-only test, this fork’s version [tied with the original](benchmark/trim/README.md): both kept every fact and cut all the bloat on 12 new tasks, in almost the same number of words.
 
 We gave three models the same [24 English writing tasks](benchmark/tasks.json) with and without the skill. We paired similar screens and changed a product detail that should affect the wording. We also included copy that already worked to see if the agent would leave it alone.
 
@@ -62,20 +68,23 @@ Eleven answers went from failing to passing. One went the other way. On the expo
 
 **How much did the full skill add?** A [one-sentence prompt](benchmark/short/prompt.md) got 69/72 in a separate comparison. Fresh reviewers gave the same saved full-skill answers 72/72 that time. They both accepted the disputed export. And all three models already trimmed the rename dialog shown above without any guidance.
 
+**Did it cut words?** Only a little. On the 54 pairs where both answers kept the facts, the original skill went from 1,413 words to 1,370, about 3% fewer. Eighteen answers got shorter and 11 got longer. That’s why this fork adds a cutting pass, though [our tests](benchmark/trim/README.md) haven’t shown that it cuts more. [See the count](benchmark/README.md).
+
 **Did it work in code?** We froze the instructions and gave each model [six new desktop and mobile dialogs](benchmark/implementation/README.md) to edit in a localization file. All six runs, with and without the skill, preserved the keys, variables, plural forms, and accessible close label. Some edits still missed details, like whether a paused upload had kept its progress.
 
 We used the writing tasks to revise the skill, and both reviewer models also wrote answers. These results measure how well the answers met our criteria on familiar cases. We haven’t tested whether people understand the edited screens better.
 
 ## Check the results yourself
 
-Run these from the repository root with Python 3.9 or later. Both work offline and use the saved answers and judgments.
+Run these from the repository root with Python 3.9 or later. They work offline and use the saved answers and judgments.
 
 ```sh
 python3 benchmark/score.py
+python3 benchmark/brevity.py
 python3 check.py
 ```
 
-The first command recalculates the scores. The second also checks the skill, research links, localization files, and reader forms. The [full benchmark](benchmark/README.md) includes raw judgments and instructions for a human reading test. You can also [run the same tasks on another model](benchmark/RUN.md).
+The first command recalculates the scores. The second counts words in answers that kept the facts. The third checks both, along with the skill, research links, localization files, and reader forms. The [full benchmark](benchmark/README.md) includes raw judgments and instructions for a human reading test. You can also [run the same tasks on another model](benchmark/RUN.md).
 
 ## Contribute
 
