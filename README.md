@@ -2,7 +2,7 @@
 
 A skill for coding agents that cuts unnecessary text from buttons, dialogs, and error messages while keeping the details people need to make a decision.
 
-This is a fork of [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy). It adds a stricter cutting pass, before-and-after examples, and a word count for the benchmark. The research, tests, and scores below come from the original.
+This is a fork of [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy). It adds a short cutting pass, trimming tests, and a word count for the benchmark. The research, tests, and scores below come from the original.
 
 A rename dialog can usually skip the paragraph explaining how to rename a folder. A delete dialog still needs to say whether you can get the folder back.
 

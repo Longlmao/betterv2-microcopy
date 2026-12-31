@@ -15,22 +15,9 @@ Start with the user’s task, the surrounding controls, and the actual behavior.
 
 Name the immediate action and its target. Replace a vague confirmation with the verb that distinguishes the choices. Separate requesting from joining, opening a picker from executing a command, and closing from declining. Follow the product’s terms, capitalization, shortcuts, and platform conventions.
 
-## Cut, then check
+Cover the body. Read the title, current values, and controls. Add a line back only if it changes what someone would choose, expect, or do next. Omit a whole text slot when it adds nothing. Leave good copy unchanged.
 
-Cover everything except the title, current values, and controls. Add a line back only if it changes what someone would choose, expect, or do next. Omit a whole text slot when it adds nothing. Leave good copy unchanged.
-
-- **Descriptions.** Delete helper text that restates a title, label, placeholder, or visible value, or that narrates the controls.
-- **Buttons.** Use a verb and only the words that separate this choice from the others. Keep a target or count when the title or selection could mislead. Explain consequences in the body.
-- **Dialogs.** Ask the question once. Explain Cancel or Close only when its effect is surprising.
-- **Errors.** Say what failed, then the fix. Cut apologies, blame, generic reassurance, and “Something went wrong.”
-- **Lead-ins.** Start with the fact. Cut openings such as “Please note that,” “This will,” “You are about to,” and “In order to.”
-
-| Before | After | Why |
-| --- | --- | --- |
-| **Time zone** · Select your time zone from the list below. | **Time zone** | The label and menu already say it. |
-| **Archive #design?** · Please note that archiving this channel will remove it from the sidebar for everyone. | **Archive #design?** · Removes it from everyone’s sidebar. | The lead-in goes. “Everyone” stays. |
-| Oops! We’re sorry, but your photo could not be uploaded because it is larger than 10 MB. | Photo is over 10 MB. Choose a smaller one. | The cause and the fix stay. |
-| **Public profile** · Anyone with the link can see your email. | No change | The label doesn’t reveal the email. |
+Cut helper text that restates a label or narrates the controls, repeated questions, apologies, and generic reassurance. Start with the fact, without lead-ins such as “Please note that” or “You are about to.” Never drop who, when, or what is lost to save words.
 
 ## Keep the facts that change the decision
 
