@@ -40,6 +40,7 @@ if __name__ == '__main__':
     sys.path.insert(0, str(root / 'benchmark'))
     from readers import forms
     from score import read, score
+    from brevity import compare, flags, words
 
     # Pin the numbers reported in benchmark/README.md to the original ratings.
     expected = {
@@ -51,6 +52,21 @@ if __name__ == '__main__':
         rows = score(edition)
         actual = [(r['base'], r['guided'], r['gain'], r['loss']) for r in rows.values()]
         assert actual == counts, (edition, actual)
+    # Totals per round: pairs that passed, words before and after, shorter, longer.
+    lengths = {
+        'draft': (54, 1423, 1476, 11, 19),
+        'final': (54, 1413, 1370, 18, 11),
+        'short': (63, 1648, 1574, 25, 12),
+    }
+    for edition, counts in lengths.items():
+        actual = tuple(map(sum, zip(*compare(edition).values())))
+        assert actual == counts, (edition, actual)
+    assert words('× Close and decide later\nRename folder\n[Brand assets]\nCancel | Rename') == 6
+    assert flags('Archive #design?\nPlease note that members lose access.\nCancel | Archive') == [
+        'lead-in: Please note that members lose access.']
+    assert flags('Delete this file?\nThis will delete the file.\nCancel | Delete') == [
+        'lead-in: This will delete the file.', 'repeat: This will delete the file.']
+    assert flags('Delete Budget.csv?\nIt can’t be restored.\nCancel | Delete') == []
     for path in (root / 'benchmark/answers').glob('*.json'):
         answers = read('answers/' + path.stem)
         localized = json.loads(answers['21'])
@@ -69,7 +85,7 @@ if __name__ == '__main__':
             assert len(questions) == len(key) == 11
             assert len({(int(row['case']) - 1) // 2 for row in key}) == 11
             assert all(set(q) == {'number', 'answer', 'context', 'question'} for q in questions)
-    print('Verified benchmark totals, localized JSON and balanced reader forms.', flush=True)
+    print('Verified benchmark totals, word counts, localized JSON and balanced reader forms.', flush=True)
     for script in ('benchmark/score.py', 'benchmark/implementation/check.py'):
         subprocess.run([sys.executable, str(root / script)], check=True)
     if (root / 'prompt.md').read_text(encoding='utf8').strip() != (root / 'benchmark/final/prompt.md').read_text(encoding='utf8').strip():
