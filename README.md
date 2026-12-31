@@ -42,7 +42,7 @@ The [research notes](research/README.md) cover exports, permissions, recovery, e
 
 ## How we tested it
 
-**These scores belong to the [original instructions](benchmark/final/prompt.md).** This fork’s version hasn’t been run on the benchmark yet.
+**These scores belong to the [original instructions](benchmark/final/prompt.md).** In a smaller Claude-only test, this fork’s version [tied with the original](benchmark/trim/README.md): both kept every fact and cut all the bloat on 12 new tasks, in almost the same number of words.
 
 We gave three models the same [24 English writing tasks](benchmark/tasks.json) with and without the skill. We paired similar screens and changed a product detail that should affect the wording. We also included copy that already worked to see if the agent would leave it alone.
 
@@ -68,7 +68,7 @@ Eleven answers went from failing to passing. One went the other way. On the expo
 
 **How much did the full skill add?** A [one-sentence prompt](benchmark/short/prompt.md) got 69/72 in a separate comparison. Fresh reviewers gave the same saved full-skill answers 72/72 that time. They both accepted the disputed export. And all three models already trimmed the rename dialog shown above without any guidance.
 
-**Did it cut words?** Only a little. On the 54 pairs where both answers kept the facts, the original skill went from 1,413 words to 1,370, about 3% fewer. Eighteen answers got shorter and 11 got longer. That’s why this fork adds a cutting pass. [See the count](benchmark/README.md).
+**Did it cut words?** Only a little. On the 54 pairs where both answers kept the facts, the original skill went from 1,413 words to 1,370, about 3% fewer. Eighteen answers got shorter and 11 got longer. That’s why this fork adds a cutting pass, though [our tests](benchmark/trim/README.md) haven’t shown that it cuts more. [See the count](benchmark/README.md).
 
 **Did it work in code?** We froze the instructions and gave each model [six new desktop and mobile dialogs](benchmark/implementation/README.md) to edit in a localization file. All six runs, with and without the skill, preserved the keys, variables, plural forms, and accessible close label. Some edits still missed details, like whether a paused upload had kept its progress.
 

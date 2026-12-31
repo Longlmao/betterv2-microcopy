@@ -1,0 +1,14 @@
+{
+  "01": "Notifications\nEmail notifications [On]\nDesktop notifications [Off]\nWeekly summary [On]\nSent by email, even when email notifications are off.",
+  "02": "Create your account\nFull name\nWork email\nPassword\nAt least 12 characters\nEmail me a code",
+  "03": "Duplicate page (Ctrl+D)\nShare page\nLock page for everyone",
+  "04": "Scan receipts with your camera\nOr type in the receipt details.\nNot now | Continue",
+  "05": "No messages yet",
+  "06": "Payment declined\nYour bank declined the Visa ending in 4242. Nothing was charged.\nTry again | Use another card",
+  "07": "Changes published\nVisitors may see the old version for up to 5 minutes.\nClose",
+  "08": "Auto-delete recordings\n[After 30 days]\nDeletes recordings for everyone in the workspace, including starred ones. They can’t be recovered.",
+  "09": "API key created\nCopy this key now. You won’t be able to see it again.\n[Key value]\nCopy key | Done",
+  "10": "Discard draft reply?\nThe draft will be permanently erased.\nKeep editing | Discard draft",
+  "11": "Sign out of all devices\nIncludes this device. API tokens keep working.\nSign out of all devices",
+  "12": "Import contacts\nCSV only, up to 5,000 rows. Imported contacts replace existing ones with the same email. You’ll see a preview before importing.\nChoose file"
+}

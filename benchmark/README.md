@@ -51,7 +51,7 @@ The fact scores say nothing about length, so a wordy answer can pass. [brevity.p
 | GPT-6.3 Astra | 20 | 531 | 526 | 4 | 6 |
 | All pairs | 54 | 1,413 | 1,370 | 18 | 11 |
 
-These are the original instructions. The current SKILL.md adds a cutting pass and hasn’t been run yet.
+These are the original instructions. The current SKILL.md adds a cutting pass. It [tied with the original](trim/README.md) in a smaller Claude-only test.
 
 The script also flags stock lead-ins and body sentences that only repeat an earlier line. No saved answer triggers either flag, so they can catch a regression but can’t show an improvement here. Fewer words is only better when the facts pass.
 

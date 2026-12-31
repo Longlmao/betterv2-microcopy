@@ -61,6 +61,15 @@ if __name__ == '__main__':
     for edition, counts in lengths.items():
         actual = tuple(map(sum, zip(*compare(edition).values())))
         assert actual == counts, (edition, actual)
+    # Loaded by path because its file name matches benchmark/score.py.
+    from importlib.util import module_from_spec, spec_from_file_location
+    spec = spec_from_file_location('trim_score', root / 'benchmark/trim/score.py')
+    trim = module_from_spec(spec)
+    spec.loader.exec_module(trim)
+    rows, shared = trim.tally()
+    assert len(shared) == 12 and rows == {
+        'old-1': (12, 0, 191), 'old-2': (12, 0, 187), 'old-3': (12, 0, 199),
+        'new-1': (12, 0, 192), 'new-2': (12, 0, 192), 'new-3': (12, 0, 191)}
     assert words('× Close and decide later\nRename folder\n[Brand assets]\nCancel | Rename') == 6
     assert flags('Archive #design?\nPlease note that members lose access.\nCancel | Archive') == [
         'lead-in: Please note that members lose access.']
@@ -86,7 +95,7 @@ if __name__ == '__main__':
             assert len({(int(row['case']) - 1) // 2 for row in key}) == 11
             assert all(set(q) == {'number', 'answer', 'context', 'question'} for q in questions)
     print('Verified benchmark totals, word counts, localized JSON and balanced reader forms.', flush=True)
-    for script in ('benchmark/score.py', 'benchmark/implementation/check.py'):
+    for script in ('benchmark/score.py', 'benchmark/implementation/check.py', 'benchmark/trim/score.py'):
         subprocess.run([sys.executable, str(root / script)], check=True)
     if (root / 'prompt.md').read_text(encoding='utf8').strip() != (root / 'benchmark/final/prompt.md').read_text(encoding='utf8').strip():
         print('The current prompt differs from the benchmark snapshot. Rerun before claiming new scores.')
